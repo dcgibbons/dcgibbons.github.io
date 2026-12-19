@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 696" width="920" height="696" role="img" aria-label="Commodore 128 Default Memory Map (Power-On / BASIC 7.0)">
+  <defs>
+    <pattern id="hatch-gold" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#261a42"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#f0b429" stroke-width="2.4" opacity="0.45"/>
+    </pattern>
+    <linearGradient id="accent-glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#e8b84b" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.18"/>
+    </linearGradient>
+    <clipPath id="card-clip">
+      <rect x="0" y="0" width="920" height="696" rx="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="920" height="696" fill="#0d1117"/>
+
+  <rect x="0" y="0" width="920" height="82" fill="#131924"/>
+  <line x1="0" y1="82" x2="920" y2="82" stroke="#232c3d" stroke-width="1"/>
+  <rect x="28" y="20" width="4" height="44" rx="2" fill="#e8b84b"/>
+  <text x="42" y="30" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700"
+        letter-spacing="1.6" fill="#e8b84b">COMMODORE 128 PROGRAMMER'S REFERENCE GUIDE</text>
+  <text x="42" y="51" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="700"
+        fill="#f3f6fb">Commodore 128 Default Memory Map (Power-On / BASIC 7.0)</text>
+  <text x="42" y="68" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5"
+        fill="#8b98ab">Physical RAM Banks 0 &amp; 1 vs. Default Bank 15 (MMU $FF00 = $00)  ·  1 KB Common RAM ($D506 = $04)</text>
+  <text x="222.0" y="109" text-anchor="middle" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="700" fill="#bae6fd">RAM BANK 0 (PHYSICAL)</text>
+  <text x="222.0" y="124" text-anchor="middle" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="9.0" fill="#8b98ab">64 KB  ·  MMU = $3F (no I/O)</text>
+  <text x="468.0" y="109" text-anchor="middle" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="700" fill="#a7f3d0">RAM BANK 1 (PHYSICAL)</text>
+  <text x="468.0" y="124" text-anchor="middle" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="9.0" fill="#8b98ab">64 KB  ·  MMU = $7F (no I/O)</text>
+  <text x="712.0" y="109" text-anchor="middle" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="700" fill="#ddd6fe">BANK 15 — DEFAULT VIEW</text>
+  <text x="712.0" y="124" text-anchor="middle" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="9.0" fill="#8b98ab">MMU $FF00 = $00 (power-on)</text>
+  <line x1="336" y1="136" x2="598" y2="136" stroke="#334155" stroke-width="0.9" stroke-dasharray="3,3" opacity="0.65"/>
+  <line x1="336" y1="182" x2="598" y2="182" stroke="#334155" stroke-width="0.9" stroke-dasharray="3,3" opacity="0.65"/>
+  <line x1="336" y1="326" x2="598" y2="326" stroke="#334155" stroke-width="0.9" stroke-dasharray="3,3" opacity="0.65"/>
+  <line x1="336" y1="568" x2="598" y2="568" stroke="#334155" stroke-width="0.9" stroke-dasharray="3,3" opacity="0.65"/>
+  <rect x="108" y="136" width="228" height="42" rx="4" fill="#1e293b" stroke="#64748b" stroke-width="1"/>
+  <rect x="108" y="136" width="4.5" height="42" rx="2" fill="#64748b"/>
+  <text x="119" y="153.5" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#f3f6fb">Common RAM</text>
+  <text x="328" y="153.5" text-anchor="end" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.9" font-weight="600" fill="#cbd5e1">1 KB</text>
+  <text x="119" y="167.0" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.6" fill="#b0bdd0">Zero page, stack, vectors</text>
+  <rect x="108" y="182" width="228" height="42" rx="4" fill="#13304f" stroke="#38bdf8" stroke-width="1"/>
+  <rect x="108" y="182" width="4.5" height="42" rx="2" fill="#38bdf8"/>
+  <text x="119" y="199.5" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#f3f6fb">Screen, Buf &amp; Sprites</text>
+  <text x="328" y="199.5" text-anchor="end" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.9" font-weight="600" fill="#bae6fd">3 KB</text>
+  <text x="119" y="213.0" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.6" fill="#b0bdd0">$0400 VIC · $0E00 sprites</text>
+  <rect x="108" y="228" width="228" height="42" rx="4" fill="#13304f" stroke="#38bdf8" stroke-width="1"/>
+  <rect x="108" y="228" width="4.5" height="42" rx="2" fill="#38bdf8"/>
+  <text x="119" y="245.5" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#f3f6fb">F-Key Tables &amp; Free ML</text>
+  <text x="328" y="245.5" text-anchor="end" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.9" font-weight="600" fill="#bae6fd">3 KB</text>
+  <text x="119" y="259.0" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.6" fill="#b0bdd0">$1000 keys · $1300-$1BFF ML</text>
+  <rect x="108" y="274" width="228" height="48" rx="4" fill="#13304f" stroke="#38bdf8" stroke-width="1"/>
+  <rect x="108" y="274" width="4.5" height="48" rx="2" fill="#38bdf8"/>
+  <text x="119" y="291.5" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#f3f6fb">BASIC / Hi-Res</text>
+  <text x="328" y="291.5" text-anchor="end" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.9" font-weight="600" fill="#bae6fd">9 KB</text>
+  <text x="119" y="305.0" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.6" fill="#b0bdd0">MEMBOT $1C00 · VIC bitmap</text>
+  <rect x="108" y="326" width="228" height="238" rx="4" fill="#13304f" stroke="#38bdf8" stroke-width="1"/>
+  <rect x="108" y="326" width="4.5" height="238" rx="2" fill="#38bdf8"/>
+  <text x="328" y="344" text-anchor="end" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="9.2" font-weight="600" fill="#bae6fd">~48 KB</text>
+  <text x="119" y="421.5" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#f3f6fb">BASIC 7.0 Program</text>
+  <text x="119" y="437.5" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.9" fill="#b0bdd0">Text &amp; user ML code</text>
+  <text x="119" y="451.5" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.9" fill="#b0bdd0">Hidden behind ROMs</text>
+  <text x="119" y="465.5" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.9" fill="#b0bdd0">when Bank 15 is active</text>
+  <rect x="108" y="568" width="228" height="38" rx="4" fill="#3d1622" stroke="#fb7185" stroke-width="1"/>
+  <rect x="108" y="568" width="4.5" height="38" rx="2" fill="#fb7185"/>
+  <text x="119" y="583.5" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#f3f6fb">MMU Regs + RAM / Vecs</text>
+  <text x="328" y="583.5" text-anchor="end" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.9" font-weight="600" fill="#fecdd3">256 B</text>
+  <text x="119" y="597.0" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.6" fill="#b0bdd0">5 B MMU ($FF00-$FF04) + RAM</text>
+  <rect x="354" y="136" width="228" height="42" rx="4" fill="#1e293b" stroke="#64748b" stroke-width="1"/>
+  <rect x="354" y="136" width="4.5" height="42" rx="2" fill="#64748b"/>
+  <text x="365" y="153.5" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#f3f6fb">Common RAM</text>
+  <text x="574" y="153.5" text-anchor="end" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.9" font-weight="600" fill="#cbd5e1">1 KB</text>
+  <text x="365" y="167.0" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.6" fill="#b0bdd0">Mirrors Bank 0 ($D506)</text>
+  <rect x="354" y="182" width="228" height="382" rx="4" fill="#103533" stroke="#34d399" stroke-width="1"/>
+  <rect x="354" y="182" width="4.5" height="382" rx="2" fill="#34d399"/>
+  <text x="574" y="200" text-anchor="end" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="9.2" font-weight="600" fill="#a7f3d0">~63 KB</text>
+  <text x="365" y="349.5" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#f3f6fb">BASIC 7.0 Variables</text>
+  <text x="365" y="365.5" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.9" fill="#b0bdd0">Arrays, strings &amp; scalar data</text>
+  <text x="365" y="379.5" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.9" fill="#b0bdd0">Dedicated 63 KB data bank</text>
+  <text x="365" y="393.5" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.9" fill="#b0bdd0">separate from program text</text>
+  <rect x="354" y="568" width="228" height="38" rx="4" fill="#3d1622" stroke="#fb7185" stroke-width="1"/>
+  <rect x="354" y="568" width="4.5" height="38" rx="2" fill="#fb7185"/>
+  <text x="365" y="583.5" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#f3f6fb">MMU Regs + RAM / Vecs</text>
+  <text x="574" y="583.5" text-anchor="end" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.9" font-weight="600" fill="#fecdd3">256 B</text>
+  <text x="365" y="597.0" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.6" fill="#b0bdd0">5 B MMU ($FF00-$FF04) + RAM</text>
+  <rect x="595" y="133" width="234" height="476" rx="7" fill="none" stroke="#e8b84b" stroke-width="1.2" stroke-dasharray="4,3" opacity="0.6"/>
+  <rect x="598" y="136" width="228" height="42" rx="4" fill="#1e293b" stroke="#64748b" stroke-width="1"/>
+  <rect x="598" y="136" width="4.5" height="42" rx="2" fill="#64748b"/>
+  <text x="609" y="153.5" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#f3f6fb">Common RAM</text>
+  <text x="818" y="153.5" text-anchor="end" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.9" font-weight="600" fill="#cbd5e1">1 KB</text>
+  <text x="609" y="167.0" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.6" fill="#b0bdd0">Shared from Bank 0</text>
+  <rect x="598" y="182" width="228" height="140" rx="4" fill="#13304f" stroke="#38bdf8" stroke-width="1"/>
+  <rect x="598" y="182" width="4.5" height="140" rx="2" fill="#38bdf8"/>
+  <text x="818" y="200" text-anchor="end" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="9.2" font-weight="600" fill="#bae6fd">15 KB</text>
+  <text x="609" y="228.5" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#f3f6fb">Bank 0 Low RAM</text>
+  <text x="609" y="244.5" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.9" fill="#b0bdd0">Non-common RAM visible</text>
+  <text x="609" y="258.5" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.9" fill="#b0bdd0">in default Bank 15</text>
+  <text x="609" y="272.5" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.9" fill="#b0bdd0">($0400-$3FFF)</text>
+  <rect x="598" y="326" width="228" height="52" rx="4" fill="#261a42" stroke="#a78bfa" stroke-width="1"/>
+  <rect x="598" y="326" width="4.5" height="52" rx="2" fill="#a78bfa"/>
+  <text x="609" y="343.5" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#f3f6fb">BASIC 7.0 Lo ROM</text>
+  <text x="818" y="343.5" text-anchor="end" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.9" font-weight="600" fill="#ddd6fe">16 KB</text>
+  <text x="609" y="357.0" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.6" fill="#b0bdd0">Microsoft BASIC 7.0</text>
+  <rect x="598" y="382" width="228" height="52" rx="4" fill="#261a42" stroke="#a78bfa" stroke-width="1"/>
+  <rect x="598" y="382" width="4.5" height="52" rx="2" fill="#a78bfa"/>
+  <text x="609" y="399.5" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#f3f6fb">BASIC 7.0 Hi ROM</text>
+  <text x="818" y="399.5" text-anchor="end" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.9" font-weight="600" fill="#ddd6fe">16 KB</text>
+  <text x="609" y="413.0" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.6" fill="#b0bdd0">BASIC 7.0 + ML Monitor</text>
+  <rect x="598" y="438" width="228" height="38" rx="4" fill="#261a42" stroke="#a78bfa" stroke-width="1"/>
+  <rect x="598" y="438" width="4.5" height="38" rx="2" fill="#a78bfa"/>
+  <text x="609" y="453.5" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#f3f6fb">Screen Editor ROM</text>
+  <text x="818" y="453.5" text-anchor="end" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.9" font-weight="600" fill="#ddd6fe">4 KB</text>
+  <text x="609" y="467.0" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.6" fill="#b0bdd0">40/80-col editor &amp; kbd</text>
+  <rect x="598" y="480" width="228" height="40" rx="4" fill="#3d1622" stroke="#fb7185" stroke-width="1"/>
+  <rect x="598" y="480" width="4.5" height="40" rx="2" fill="#fb7185"/>
+  <text x="609" y="495.5" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#f3f6fb">Hardware I/O Space</text>
+  <text x="818" y="495.5" text-anchor="end" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.9" font-weight="600" fill="#fecdd3">4 KB</text>
+  <text x="609" y="509.0" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.6" fill="#b0bdd0">VIC-IIe, SID, MMU, VDC, CIA</text>
+  <rect x="598" y="524" width="228" height="40" rx="4" fill="#261a42" stroke="#a78bfa" stroke-width="1"/>
+  <rect x="598" y="524" width="4.5" height="40" rx="2" fill="#a78bfa"/>
+  <text x="609" y="539.5" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#f3f6fb">KERNAL ROM</text>
+  <text x="818" y="539.5" text-anchor="end" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.9" font-weight="600" fill="#ddd6fe">~8 KB</text>
+  <text x="609" y="553.0" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.6" fill="#b0bdd0">OS I/O, disk &amp; boot</text>
+  <rect x="598" y="568" width="228" height="38" rx="4" fill="#3d1622" stroke="#fb7185" stroke-width="1"/>
+  <rect x="598" y="568" width="4.5" height="38" rx="2" fill="#fb7185"/>
+  <text x="609" y="583.5" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#f3f6fb">MMU + KERNAL Jmp / Vecs</text>
+  <text x="818" y="583.5" text-anchor="end" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.9" font-weight="600" fill="#fecdd3">256 B</text>
+  <text x="609" y="597.0" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="8.6" fill="#b0bdd0">5 B MMU · $FF62 JDLCHR · vecs</text>
+  <text x="100" y="160.5" text-anchor="end" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="9.5" fill="#8b98ab">$0000-$03FF</text>
+  <text x="100" y="206.5" text-anchor="end" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="9.5" fill="#8b98ab">$0400-$0FFF</text>
+  <text x="100" y="252.5" text-anchor="end" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="9.5" fill="#8b98ab">$1000-$1BFF</text>
+  <text x="100" y="301.5" text-anchor="end" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="9.5" fill="#8b98ab">$1C00-$3FFF</text>
+  <text x="100" y="448.5" text-anchor="end" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="9.5" fill="#8b98ab">$4000-$FEFF</text>
+  <text x="100" y="590.5" text-anchor="end" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="9.5" fill="#8b98ab">$FF00-$FFFF</text>
+  <text x="834" y="160.5" text-anchor="start" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="9.5" fill="#8b98ab">$0000-$03FF</text>
+  <text x="834" y="255.5" text-anchor="start" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="9.5" fill="#8b98ab">$0400-$3FFF</text>
+  <text x="834" y="355.5" text-anchor="start" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="9.5" fill="#8b98ab">$4000-$7FFF</text>
+  <text x="834" y="411.5" text-anchor="start" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="9.5" fill="#8b98ab">$8000-$BFFF</text>
+  <text x="834" y="460.5" text-anchor="start" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="9.5" fill="#8b98ab">$C000-$CFFF</text>
+  <text x="834" y="503.5" text-anchor="start" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="9.5" fill="#8b98ab">$D000-$DFFF</text>
+  <text x="834" y="547.5" text-anchor="start" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="9.5" fill="#8b98ab">$E000-$FEFF</text>
+  <text x="834" y="590.5" text-anchor="start" font-family="Menlo, SF Mono, Monaco, Consolas, monospace" font-size="9.5" fill="#8b98ab">$FF00-$FFFF</text>
+  <text x="28" y="625" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="9.5" fill="#6e7b8f">Default Bank 15 exposes 16 KB of Bank 0 RAM ($0000-$3FFF: 1 KB common + 15 KB low RAM); Moria8 switches to $3E/$7E/$7F to reclaim all 128 KB.</text>
+  <line x1="28" y1="635" x2="892" y2="635" stroke="#232c3d" stroke-width="1"/>
+  <rect x="28.0" y="647" width="13" height="11" rx="2.5" fill="#1e293b" stroke="#64748b" stroke-width="1.2"/>
+  <text x="47.0" y="656.2" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="10.2" fill="#8b98ab">Common RAM (shared)</text>
+  <rect x="244.0" y="647" width="13" height="11" rx="2.5" fill="#13304f" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="263.0" y="656.2" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="10.2" fill="#8b98ab">Bank 0 RAM</text>
+  <rect x="460.0" y="647" width="13" height="11" rx="2.5" fill="#103533" stroke="#34d399" stroke-width="1.2"/>
+  <text x="479.0" y="656.2" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="10.2" fill="#8b98ab">Bank 1 RAM</text>
+  <rect x="676.0" y="647" width="13" height="11" rx="2.5" fill="#261a42" stroke="#a78bfa" stroke-width="1.2"/>
+  <text x="695.0" y="656.2" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="10.2" fill="#8b98ab">System ROMs</text>
+  <rect x="28.0" y="668" width="13" height="11" rx="2.5" fill="#3d1622" stroke="#fb7185" stroke-width="1.2"/>
+  <text x="47.0" y="677.2" font-family="Helvetica Neue, -apple-system, Helvetica, Arial, sans-serif" font-size="10.2" fill="#8b98ab">Hardware I/O &amp; MMU regs</text>
+  </g>
+  <rect x="0.75" y="0.75" width="918.5" height="694.5" rx="13.5"
+        fill="none" stroke="#262f3f" stroke-width="1.5"/>
+</svg>
