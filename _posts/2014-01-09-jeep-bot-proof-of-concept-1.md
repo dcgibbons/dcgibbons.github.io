@@ -17,7 +17,8 @@ and a longish video of how the testing went.
 If you want to skip all the bench testing, the actual in-car testing happens
 at the 11:15 mark of the video.
 
-![](https://www.youtube.com/watch?v=v64EYqzys0Q)
+<a href="https://youtu.be/v64EYqzys0Q" target="_blank">https://youtu.be/v64EYqzys0Q</a>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/v64EYqzys0Q" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 
 Code for the demo can be found
 at [https://github.com/dcgibbons/jeepbot/tree/poc1](https://github.com/dcgibbons/jeepbot/tree/poc1

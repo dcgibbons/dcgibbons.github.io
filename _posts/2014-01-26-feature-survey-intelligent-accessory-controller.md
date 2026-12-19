@@ -8,10 +8,10 @@ author: chadwick
 permalink: "/2014/01/26/feature-survey-intelligent-accessory-controller/"
 ---
 If you saw my post about hacking the [CAN-Interior bus of a
-JK](http://chadgibbons.com/2013/12/29/hacking-the-jeep-interior-can-bus/), you
+JK](https://chadgibbons.com/2013/12/29/hacking-the-jeep-interior-can-bus/), you
 noticed my comments about building an intelligent accessory switching system.
 I'm [pretty far
-along](http://chadgibbons.com/2014/01/09/jeep-bot-proof-of-concept-1/) with
+along](https://chadgibbons.com/2014/01/09/jeep-bot-proof-of-concept-1/) with
 that, and would love to get some feedback from the community on features
 they'd like to see.
 

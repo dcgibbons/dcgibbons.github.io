@@ -22,5 +22,6 @@ patterns and written in the Erlang programming language.
 You can watch a recording of the presentation below, as well as review the
 [slide deck](https://speakerdeck.com/dcgibbons/erlang-micro-services-with-all-the-buzzwords).
 
-![](https://www.youtube.com/watch?v=9o-2K-5SaGw&t=1s)
+<a href="https://youtu.be/9o-2K-5SaGw?t=1" target="_blank">https://youtu.be/9o-2K-5SaGw</a>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/9o-2K-5SaGw?start=1" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 

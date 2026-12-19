@@ -18,7 +18,7 @@ The tour began in the town of [Glenwood
 Springs](http://www.ci.glenwood-springs.co.us/). We checked in on Saturday,
 June 20th at [Sopris Elementary School](http://ses.rfsd.k12.co.us/) in town.
 
-# Training
+## Training
 
 I had not planned on doing this bicycle tour at the beginning of the year, it
 was always just in the back of my mind as something I'd like to do someday. I
@@ -55,9 +55,9 @@ supplies. I had not used one before, and didn't like the idea, but it actually
 fit comfortably and did not seem to impact my aerodynamics at all while
 wearing it.
 
-# The Ride
+## The Ride
 
-## Day 1 - Glenwood Springs to Hotchkiss[![]({{ site.baseurl }}/assets/images/3672212892_4465c1d728_m.jpg "McClure Pass climb")](http://www.flickr.com/photos/26521676@N00/3672212892/)
+### Day 1 - Glenwood Springs to Hotchkiss[![]({{ site.baseurl }}/assets/images/3672212892_4465c1d728_m.jpg "McClure Pass climb")](http://www.flickr.com/photos/26521676@N00/3672212892/)
 
 We left Glenwood Springs on the [Rio Grande
 Trail](http://www.aspentimes.com/article/20080605/RECREATION04/808089755/1030&parentprofile=1065)
@@ -92,7 +92,7 @@ ascent. Thanks to a fast, long descent, my average speed on the day was 15.8
 MPH. Afterward, I was naturally tired but felt good and enjoyed the great
 ride.
 
-## Day 2 - Hotchkiss to Grand Junction
+### Day 2 - Hotchkiss to Grand Junction
 
 We left Hotchkiss on Monday morning on what promised to be the most difficult
 ride of the tour. Not only did we have over 90 miles to cover, we had the long
@@ -141,7 +141,7 @@ despite drinking and eating everything in sight for the entire day. I decided
 that evening to not ride on day 3 and just SAG out, but my plans for that were
 somewhat thwarted the next day.
 
-## Day 3 - Grand Junction to Montrose
+### Day 3 - Grand Junction to Montrose
 
 Our third day was considered an easy travel day, with a relatively flat and
 short ride ~60 mile ride from Grand Junction to Montrose. For those feeling up
@@ -155,7 +155,7 @@ skipping the last 15 miles or so of the ride. I felt absolutely terrible the
 entire time I was on the bike this day, so the short distance and extra rest
 time was something I needed.
 
-## Day 4 - Montrose to Crested Butte
+### Day 4 - Montrose to Crested Butte
 
 ![]({{ site.baseurl }}/assets/images/3672219600_7fa97ea9cf_m.jpg "Blue Mesa")
 
@@ -183,7 +183,7 @@ altitudes of the area.
 Today I spent 8 hours 15 minutes on the bike over 90.7 miles with 6,120 ft
 total ascent. My average speed was a slow 12.4 MPH with a max of 39.3 MPH.
 
-## Day 5 - Crested Butte
+### Day 5 - Crested Butte
 
 ![]({{ site.baseurl }}/assets/images/3672223240_bf50b6b911_m.jpg "Crested Butte")
 
@@ -204,7 +204,7 @@ The day off really made a difference to my mood and physical well-being. The
 few hours extra sleep seemed to do wonders for my overall stamina and I was
 ready to tackle the next couple of days to finish out the tour.
 
-## Day 6 - Crested Butte to Buena Vista
+### Day 6 - Crested Butte to Buena Vista
 
 ![]({{ site.baseurl }}/assets/images/3672229528_6460477e1f_m.jpg "Taylor Park
 Reservoir")Day 6 promised to be one of the best days of the tour. We were
@@ -273,7 +273,7 @@ and made sure our luggage was covered before anything got too wet.
 Today I spent 5 hours 39 minutes on the bike over 54.9 miles with 4,540 ft
 ascent. With no descent to pick it up, my average was only 11.4 MPH.
 
-## Day 7 - Buena Vista to Glenwood Springs
+### Day 7 - Buena Vista to Glenwood Springs
 
 Our final day was also our longest, with over 100 miles on tap including a
 climb over [Independence Pass](http://www.independence-pass.com/). We had a
@@ -323,7 +323,7 @@ On this final day I spent 7 hours 58 minutes on the bike over 101.9 miles with
 4,900 ft total ascent. My average speed was 14.1 MPH with a maximum of 40.7
 MPH.
 
-# Reflections
+## Reflections
 
 On gearing: while changing the rear cassette to an 12-27 was a great idea,
 having a standard double crankset was not such a great idea. I paid attention

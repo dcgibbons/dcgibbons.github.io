@@ -35,7 +35,7 @@ structure we're after and a place for our drawing canvas to reside.
 
 ```
 <title>Rich Graph Example using HTML5's Canvas Element</title>
-# Rich Graph Example using HTML5's Canvas Element
+## Rich Graph Example using HTML5's Canvas Element
 <canvas id="graph1" width="500" height="200">
       This text is displayed if your browser sucks.
     </canvas>
@@ -108,9 +108,9 @@ There are other problems, too. Today, for example, the font measurement
 abilities in the HTML5 specification are lacking.
 
 If you want to see the example in action click
-[here.](http://chadgibbons.com/wp-content/uploads/2010/04/canvas-graphs.html)
+[here.](https://chadgibbons.com/wp-content/uploads/2010/04/canvas-graphs.html)
 View the source in your browser to see the final source code to the example. A
 screenshot of the example is below.
 
-[![]({{ site.baseurl }}/assets/images/Screen-shot-2010-04-11-at-16.44.55.png "Screen shot of graph")](http://chadgibbons.com/wp-content/uploads/2010/04/Screen-shot-2010-04-11-at-16.44.55.png)
+[![]({{ site.baseurl }}/assets/images/Screen-shot-2010-04-11-at-16.44.55.png "Screen shot of graph")](https://chadgibbons.com/wp-content/uploads/2010/04/Screen-shot-2010-04-11-at-16.44.55.png)
 

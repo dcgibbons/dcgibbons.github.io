@@ -37,10 +37,10 @@ on the bike from the experience.
 
 <!--nextpage-->
 
-# **Training**
+## **Training**
 
 Unlike
-[2009](http://chadgibbons.com/2009/07/02/2009-bicycle-tour-of-colorado/), I
+[2009](https://chadgibbons.com/2009/07/02/2009-bicycle-tour-of-colorado/), I
 knew coming into 2010 that I was going to ride either Ride the Rockies or the
 Bicycle Tour of Colorado again. I put in&nbsp;significantly&nbsp;more time and
 effort into training prior to this year's event compared to last year. Instead
@@ -86,9 +86,9 @@ lot to improve sustained strength on the longer climbs I had coming up.
 
 <!--nextpage-->
 
-# The Ride
+## The Ride
 
-## Day 1 - Colorado National Monument
+### Day 1 - Colorado National Monument
 
 Our first day was a short ride through the [Colorado National
 Monument](http://www.nps.gov/colm/index.htm) just outside Grand Junction. The
@@ -118,7 +118,7 @@ monument was a weekly ride ritual for them. That would not get old.
 
 <!--nextpage-->
 
-## Day 2 - Grand Junction to Delta via Grand Mesa
+### Day 2 - Grand Junction to Delta via Grand Mesa
 
 Day 2 was the hardest day of the tour on paper, and proved to be on the road,
 too. Oddly enough, during last year's Bicycle Tour of Colorado, we also rode
@@ -152,7 +152,7 @@ hours of actual riding time to cover 94 miles. I did 3,578 kJ and my TSS was
 
 <!--nextpage-->
 
-## Day 3 - Delta to Ouray
+### Day 3 - Delta to Ouray
 
 Day 3 was assumed to be a nice easy day for us to recover. At only 67 miles
 and with a nice gentle slope up to the town of Ouray, it didn't look like a
@@ -178,7 +178,7 @@ beer and food.
 
 <!--nextpage-->
 
-## **Day 4 - Ouray to Durango via Red Mountain Pass, Molas Pass and Coal Bank Pass**
+### **Day 4 - Ouray to Durango via Red Mountain Pass, Molas Pass and Coal Bank Pass**
 
 ![]({{ site.baseurl }}/assets/images/4743969172_9412856cfd_m.jpg "Chad climbing Red Mountain Pass")
 
@@ -245,7 +245,7 @@ with 7,818 ft of elevation gain.
 
 <!--nextpage-->
 
-## Day 5 - Durango to Pagosa Springs
+### Day 5 - Durango to Pagosa Springs
 
 But not for me! I decided to take a tactical rest day on day 5, despite the
 promise of an easy day. The route was a long 87 miles, but with only 2 short
@@ -272,7 +272,7 @@ kindness from strangers saved my bacon!
 
 <!--nextpage-->
 
-## Day 6 - Pagosa Springs to Alamosa via Wolf Creek Pass
+### Day 6 - Pagosa Springs to Alamosa via Wolf Creek Pass
 
 Day 6 started with a climb up Wolf Creek Pass on US160 - one of my favorite
 passes to drive over in a car, especially if you take the side road off the
@@ -318,7 +318,7 @@ ft of total elevation gain.
 
 <!--nextpage-->
 
-## Day 7 - Alamosa to Pagosa Springs
+### Day 7 - Alamosa to Pagosa Springs
 
 The final day of the tour turned out to be one of the most fun, thanks largely
 to Mother Nature cooperating with favorable wind conditions. We road north
@@ -347,7 +347,7 @@ my plane ride home the next morning.
 
 <!--nextpage-->
 
-# Reflections
+## Reflections
 
 On the tour: The Ride the Rockies organizers are very professional and the
 overall smoothness of the tour reflects it. Everything wasn't perfect, but it
@@ -397,7 +397,7 @@ ridden as much total volume, nor would I have utilized the build-up and
 recovery cycles effectively and would have not been in peak condition for the
 tour.
 
-## Ride Your Bike
+### Ride Your Bike
 
 If you haven't done a long bike tour yet, especially somewhere in the
 mountains, put it on your list. If you like to ride, there is something really

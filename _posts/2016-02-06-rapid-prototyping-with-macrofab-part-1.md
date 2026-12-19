@@ -8,7 +8,7 @@ author: chadwick
 permalink: "/2016/02/06/rapid-prototyping-with-macrofab-part-1/"
 ---
 As part of
-my [jeepbot](http://chadgibbons.com/2014/01/09/jeep-bot-proof-of-concept-1/)
+my [jeepbot](https://chadgibbons.com/2014/01/09/jeep-bot-proof-of-concept-1/)
 project, I wanted to build some printed circuit boards (PCBs) to test the
 concept, try out different designs, and generally just have a real solution. I
 learned quickly that going from [LEGO](http://www.lego.com/en-us/)-style
@@ -52,7 +52,7 @@ uploading your design either directly from your design tool, such as
 file formats. Since I'm using Eagle, that was an easy choice.
 
 [![Screen Shot 2016-02-06 at 3.42.53 PM]({{ site.baseurl
-}}/assets/images/Screen-Shot-2016-02-06-at-3.42.53-PM-300x212.png)](http://chadgibbons.com/wp-content/uploads/2016/02/Screen-Shot-2016-02-06-at-3.42.53-PM.png)After
+}}/assets/images/Screen-Shot-2016-02-06-at-3.42.53-PM-300x212.png)](https://chadgibbons.com/wp-content/uploads/2016/02/Screen-Shot-2016-02-06-at-3.42.53-PM.png)After
 your files are uploaded and their system processes them, you are presented
 with a view of your PCB and all of its layers. You also start getting a cost
 estimate on your design based upon the PCB price, the parts, and MacroFab's
@@ -60,7 +60,7 @@ own labor costs. As you can seen from the screenshot, this board costs less
 than $17 for a quantity of 1. Absolutely amazing.
 
 [![Screen Shot 2016-02-06 at 3.43.16 PM]({{ site.baseurl
-}}/assets/images/Screen-Shot-2016-02-06-at-3.43.16-PM-300x140.png)](http://chadgibbons.com/wp-content/uploads/2016/02/Screen-Shot-2016-02-06-at-3.43.16-PM.png)The
+}}/assets/images/Screen-Shot-2016-02-06-at-3.43.16-PM-300x140.png)](https://chadgibbons.com/wp-content/uploads/2016/02/Screen-Shot-2016-02-06-at-3.43.16-PM.png)The
 next step in the process is going through your bill of materials. As I learned
 later, this is the part of the process where you need to pay the most
 attention. MacroFab's software will do a decent job of finding parts for you
@@ -106,7 +106,7 @@ the right one for me automatically). No matter, I had a bunch of those in my
 workshop at the house, so I asked them to skip placement of the part.
 
 [![IMG_2365]({{ site.baseurl
-}}/assets/images/IMG_2365-300x210.jpg)](http://chadgibbons.com/wp-content/uploads/2016/02/IMG_2365.jpg)About
+}}/assets/images/IMG_2365-300x210.jpg)](https://chadgibbons.com/wp-content/uploads/2016/02/IMG_2365.jpg)About
 two weeks (during the busy holiday season, no less!) after I submitted my
 order, my board arrived. Included were the spare parts from my order and the
 assembled board itself. How exciting, my first PCB ever! As someone who
@@ -133,7 +133,7 @@ delivered_, I had my first PCB design built and I learned a great deal
 about the process. All of which made it much easier to do my next project, and
 the goal of all of this - the intelligent switching board for my
 [Jeep](http://www.jeep.com). See [part
-2](http://chadgibbons.com/2016/02/06/rapid-prototyping-with-macrofab-part-2/)
+2](https://chadgibbons.com/2016/02/06/rapid-prototyping-with-macrofab-part-2/)
 for more details on the next phase.
 
 

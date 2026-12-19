@@ -107,5 +107,5 @@ messages.
 
 The full Python script containing the above excerpts can be downloaded here:
 
-[test-apns-blog](http://chadgibbons.com/2009/05/11/connecting-to-apple-push-notification-services-using-python-twisted/test-apns-blog/)
+[test-apns-blog](https://chadgibbons.com/2009/05/11/connecting-to-apple-push-notification-services-using-python-twisted/test-apns-blog/)
 

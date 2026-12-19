@@ -195,7 +195,7 @@ it had on my body. After that point, running became relatively easy.
 I signed up with [Fort Bend Fit](http://www.fortbendfit.org/) to utilize their
 training program for the 2009 Houston _half_-marathon. My training progressed
 much faster than I expected and I ran my first [half-marathon in
-Albuquerque](http://chadgibbons.com/2008/10/19/2008-duke-city-marathon/) in
+Albuquerque](https://chadgibbons.com/2008/10/19/2008-duke-city-marathon/) in
 October, followed by the warm-up [Houston
 half-marathon](http://www.houstonhalf.com/) a week later. At that point, I
 decided to switch to the full marathon race and continued to follow the full

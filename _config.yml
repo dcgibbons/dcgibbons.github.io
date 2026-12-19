@@ -17,7 +17,8 @@
 title: Chad Gibbons' Blog
 email: dcgibbons+blog@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Bicycles, Booze, Cars, and Coding, oh my!
+  Field notes from an engineer — software, hardware, endurance sports, and
+  whatever I'm tinkering with next.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://chadgibbons.com" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: dcgibbons
@@ -45,19 +46,10 @@ plugins:
 #   - vendor/ruby/
 
 permalink: /:year/:month/:day/:title
-google_analytics: UA-2943120-4
+google_analytics: G-71W1J6RZED
 show_excerpts: true
 
-collections:
-    authors:
-        output: true
-
 defaults:
-    - scope:
-        path: ""
-        type: "authors"
-      values:
-          layout: "author"
     - scope:
         path: ""
         type: "posts"

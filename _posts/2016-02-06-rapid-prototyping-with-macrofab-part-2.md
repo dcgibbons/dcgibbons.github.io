@@ -8,9 +8,9 @@ author: chadwick
 permalink: "/2016/02/06/rapid-prototyping-with-macrofab-part-2/"
 ---
 As I described in [Part
-1](http://chadgibbons.com/2016/02/06/rapid-prototyping-with-macrofab-part-1/),
+1](https://chadgibbons.com/2016/02/06/rapid-prototyping-with-macrofab-part-1/),
 I am using [MacroFab](http://www.macrofab.com/) for rapid prototyping of
-my [jeepbot](http://chadgibbons.com/2014/01/09/jeep-bot-proof-of-concept-1/)
+my [jeepbot](https://chadgibbons.com/2014/01/09/jeep-bot-proof-of-concept-1/)
 concept project. In this post, I'll describe the next phase of my project and
 how MacroFab has made it easy to get there.
 
@@ -66,7 +66,7 @@ asked MacroFab if it could be replaced - yep! And they did so easily, since
 this was before assembly of the board had actually begun.
 
 [![IMG_2447]({{ site.baseurl
-}}/assets/images/IMG_2447-246x300.jpg)](http://chadgibbons.com/wp-content/uploads/2016/02/IMG_2447.jpg)
+}}/assets/images/IMG_2447-246x300.jpg)](https://chadgibbons.com/wp-content/uploads/2016/02/IMG_2447.jpg)
 
 During the final assembly of the board, MacroFab found the two-port connector
 parts I selected for my CAN and power interfaces were wrong for my board
@@ -82,7 +82,7 @@ MacroFab agreed and ordered it for me. This extra order only added a couple of
 days to the overall board assembly time.
 
 [![IMG_2448]({{ site.baseurl
-}}/assets/images/IMG_2448-300x212.jpg)](http://chadgibbons.com/wp-content/uploads/2016/02/IMG_2448.jpg)A
+}}/assets/images/IMG_2448-300x212.jpg)](https://chadgibbons.com/wp-content/uploads/2016/02/IMG_2448.jpg)A
 couple of weeks after ordering, my boards arrived. I ordered two of the boards
 this time, as I wanted to be able to leave one in my
 [Jeep](http://www.jeep.com/) and use another for bench testing. As soon as
@@ -96,7 +96,7 @@ happened, but the solid power-on LED and the all 4 switch LEDs being on
 indicated to me that the core of the system was alive.
 
 [![IMG_2450]({{ site.baseurl
-}}/assets/images/IMG_2450-300x225.jpg)](http://chadgibbons.com/wp-content/uploads/2016/02/IMG_2450.jpg)
+}}/assets/images/IMG_2450-300x225.jpg)](https://chadgibbons.com/wp-content/uploads/2016/02/IMG_2450.jpg)
 
 Next I used an AVR ICSP programmer to download software using the
 [Arduino](https://www.arduino.cc) IDE, which front-ends the
@@ -109,7 +109,7 @@ display anything it receives over the CAN bus to its own serial output,
 although I did not make it easy to show serial output on this board.
 
 [![yqbnj]({{ site.baseurl
-}}/assets/images/yqbnj.gif)](http://chadgibbons.com/wp-content/uploads/2016/02/yqbnj.gif)
+}}/assets/images/yqbnj.gif)](https://chadgibbons.com/wp-content/uploads/2016/02/yqbnj.gif)
 
 Surprisingly to me, not only did the sketch download, it actually worked. The
 switch indicator LEDs lit up in turn, and with a meter I could measure the

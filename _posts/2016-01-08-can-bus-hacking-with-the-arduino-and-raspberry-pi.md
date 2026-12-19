@@ -27,9 +27,11 @@ are great to integrate with as they use an Serial Peripheral Interface (SPI).
 
 #### The Videos
 
-![](https://www.youtube.com/watch?v=f5lvxXVYxKY)
+<a href="https://youtu.be/f5lvxXVYxKY" target="_blank">https://youtu.be/f5lvxXVYxKY</a>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/f5lvxXVYxKY" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 
-![](https://www.youtube.com/watch?v=xClkZThopSk)
+<a href="https://youtu.be/xClkZThopSk" target="_blank">https://youtu.be/xClkZThopSk</a>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/xClkZThopSk" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 
 #### The CAN Bus
 

@@ -33,7 +33,7 @@ components:
 5. A [Riak](http://basho.com/products/riak-overview/ "Riak, from Basho") NoSQL database cluster, used for some application data.
 6. A legacy MySQL database server that hosts primary customer data.
 
-[![]({{ site.baseurl }}/assets/images/Chef-Deployment-Example-300x300.png "Chef Deployment Example")](http://chadgibbons.com/wp-content/uploads/2012/08/Chef-Deployment-Example.png)
+[![]({{ site.baseurl }}/assets/images/Chef-Deployment-Example-300x300.png "Chef Deployment Example")](https://chadgibbons.com/wp-content/uploads/2012/08/Chef-Deployment-Example.png)
 
 ### <!--more-->
 
