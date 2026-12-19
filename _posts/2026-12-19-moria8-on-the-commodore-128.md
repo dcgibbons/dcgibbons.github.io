@@ -1,6 +1,6 @@
 ---
 title: Moria8 on the Commodore 128
-date: 2026-12-19 10:00:00 -06:00
+date: 2026-12-19 05:00:00 +00:00
 type: post
 categories: [technology, software engineering, retrocomputing, games]
 tags: [commodore-128, 8502, vdc, 6502, retrocomputing, moria, moria8, roguelike]
