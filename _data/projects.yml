@@ -13,7 +13,7 @@
     - label: GitHub
       url: https://github.com/dcgibbons/moria8
     - label: Story
-      url: /2026/12/18/the-story-of-moria8
+      post: 2026-12-18-the-story-of-moria8
 
 - name: c128-memory
   tag: Open Hardware
@@ -38,4 +38,4 @@
     - label: GitHub
       url: https://github.com/dcgibbons/switchbot
     - label: Build Posts
-      url: /2016/02/06/rapid-prototyping-with-macrofab-part-1
+      post: 2016-02-06-rapid-prototyping-with-macrofab-part-1

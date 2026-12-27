@@ -20,7 +20,15 @@
               {%- unless forloop.first -%}
                 <span class="project-link-sep" aria-hidden="true">&middot;</span>
               {%- endunless -%}
-              <a href="{{ link.url }}">{{ link.label | escape }}</a>
+              {%- assign link_url = link.url -%}
+              {%- if link.post -%}
+                {%- assign post_suffix = link.post | append: '.md' -%}
+                {%- assign matched_post = site.posts | where_exp: 'p', 'p.path contains post_suffix' | first -%}
+                {%- if matched_post -%}
+                  {%- assign link_url = matched_post.url | relative_url -%}
+                {%- endif -%}
+              {%- endif -%}
+              <a href="{{ link_url }}">{{ link.label | escape }}</a>
             {%- endfor -%}
           </div>
         </div>

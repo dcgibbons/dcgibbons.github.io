@@ -301,7 +301,7 @@ Middle-earth Enterprises.*
     address bus dynamically switch between multiple 64 KB RAM banks, ROMs,
     and I/O windows, and designate shared "common RAM" regions across banks.
 
-[story-of-moria8]: /2026/12/18/the-story-of-moria8
+[story-of-moria8]: {% post_url 2026-12-18-the-story-of-moria8 %}
 [desterm]: https://factorofmatt.com/desterm-128-3
 [moria8]: https://moria8.org/
 [play-moria8]: https://play.moria8.org/
