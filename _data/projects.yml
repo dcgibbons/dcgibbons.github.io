@@ -1,0 +1,41 @@
+- name: Moria8
+  tag: 8-bit Assembly
+  url: https://moria8.org/
+  image: /assets/images/moria8-loading-art-c64.png
+  image_alt: "Moria8 Commodore 64 loading artwork"
+  pixelated: true
+  description: "The classic roguelike The Dungeons of Moria recreated in assembly for ten 8-bit platforms, from the VIC-20 and C64/C128 to CP/M Z80 and Intel 8080."
+  links:
+    - label: Site
+      url: https://moria8.org/
+    - label: Play
+      url: https://play.moria8.org/
+    - label: GitHub
+      url: https://github.com/dcgibbons/moria8
+    - label: Story
+      url: /2026/12/18/the-story-of-moria8
+
+- name: c128-memory
+  tag: Open Hardware
+  url: https://github.com/dcgibbons/c128-memory
+  image: /assets/images/project-c128-memory.jpg
+  image_alt: "Commodore 128DCR with 256 KB SRAM and dual-MMU riser installed"
+  description: "Reversible open-hardware 256 KB MMU and SRAM memory upgrades for the Commodore 128 family, with zero motherboard modifications."
+  links:
+    - label: GitHub
+      url: https://github.com/dcgibbons/c128-memory
+    - label: Tindie
+      url: https://www.tindie.com/stores/chadwicks-retro-fun/
+
+- name: SwitchBot
+  tag: Automotive / ESP32
+  url: https://github.com/dcgibbons/switchbot
+  image: /assets/images/project-switchbot.jpg
+  image_alt: "SwitchBot v1.0 Rev C four-layer automotive controller PCB"
+  fit: contain
+  description: "Open-source smart automotive power distribution controller for Jeep Wrangler JK with native CAN-bus support, SmartFET outputs, and ESP32-S3 control."
+  links:
+    - label: GitHub
+      url: https://github.com/dcgibbons/switchbot
+    - label: Build Posts
+      url: /2016/02/06/rapid-prototyping-with-macrofab-part-1

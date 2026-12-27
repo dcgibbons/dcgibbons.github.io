@@ -4,3 +4,5 @@
 
 layout: home
 ---
+
+{% include featured-projects.html %}

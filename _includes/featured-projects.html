@@ -1,0 +1,30 @@
+<section class="featured-projects" aria-labelledby="projects-heading">
+  <div class="projects-header">
+    <h2 id="projects-heading" class="post-list-heading">Projects</h2>
+    <a class="projects-more" href="https://github.com/{{ site.github_username }}">More on GitHub &rarr;</a>
+  </div>
+  <div class="project-grid">
+    {%- for project in site.data.projects -%}
+      <article class="project-card">
+        <a class="project-card-thumb{% if project.fit == 'contain' %} is-contain{% endif %}" href="{{ project.url }}">
+          <img src="{{ project.image | relative_url }}" alt="{{ project.image_alt | escape }}" loading="lazy"{% if project.pixelated %} class="is-pixelated"{% endif %}>
+        </a>
+        <div class="project-card-body">
+          <div class="project-card-heading">
+            <h3 class="project-card-title"><a href="{{ project.url }}">{{ project.name | escape }}</a></h3>
+            <span class="project-card-tag">{{ project.tag | escape }}</span>
+          </div>
+          <p class="project-card-desc">{{ project.description | escape }}</p>
+          <div class="project-card-links">
+            {%- for link in project.links -%}
+              {%- unless forloop.first -%}
+                <span class="project-link-sep" aria-hidden="true">&middot;</span>
+              {%- endunless -%}
+              <a href="{{ link.url }}">{{ link.label | escape }}</a>
+            {%- endfor -%}
+          </div>
+        </div>
+      </article>
+    {%- endfor -%}
+  </div>
+</section>
