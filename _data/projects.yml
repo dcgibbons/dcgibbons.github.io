@@ -26,6 +26,8 @@
       url: https://github.com/dcgibbons/c128-memory
     - label: Tindie
       url: https://www.tindie.com/stores/chadwicks-retro-fun/
+    - label: Post
+      post: 2027-01-01-a-new-commodore-128-memory-upgrade
 
 - name: SwitchBot
   tag: Automotive / ESP32
